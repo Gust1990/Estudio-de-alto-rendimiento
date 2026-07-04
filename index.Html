@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Código 89 - Estudio de Alto Rendimiento</title>
-    <!-- Icono de App Instalada / Favicon en Base64 (Sin Verde, ahora Rojo) -->
+    <!-- Icono de App Instalada / Favicon en Base64 -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICAgIDxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTQwIiBmaWxsPSIjMWUyMjFhIiBzdHJva2U9IiMzODQyMzEiIHN0cm9rZS13aWR0aD0iMTIiLz4KICAgIDxwYXRoIGQ9Ik0yNTYgNjAgQzM0MCA2MCwgNDAwIDkwLCA0MDAgMTgwIEM0MDAgMzAwLCAzMTAgMzkwLCAyNTYgNDQwIEMyMDIgMzkwLCAxMTIgMzAwLCAxMTIgMTgwIEMxMTIgOTAsIDE3MiA2MCwgMjU2IDYwIFoiIGZpbGw9IiMyYjMwMjYiIHN0cm9rZT0iIzVjNjY1MiIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogICAgPHBhdGggZD0iTTI3MCAxMTAgTDE2MCAyNjAgTDI0MCAyNjAgTDIyMCAzOTAgTDM0MCAyMjAgTDI2MCAyMjAgWiIgZmlsbD0iI2ZmMmEyYSIgZmlsdGVyPSJkcm9wLXNoYWRvdygwcHggNHB4IDhweCByZ2JhKDI1NSw0Miw0MiwwLjQpKSIvPgogICAgPGNpcmNsZSBjeD0iMTYwIiBjeT0iMTMwIiByPSIxMiIgZmlsbD0iI2ZmMTc0NCIvPgogICAgPGNpcmNsZSBjeD0iMzUyIiBjeT0iMTMwIiByPSIxMiIgZmlsbD0iIzAwYjBmZiIvPgo8L3N2Zz4=">
     <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICAgIDxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTQwIiBmaWxsPSIjMWUyMjFhIiBzdHJva2U9IiMzODQyMzEiIHN0cm9rZS13aWR0aD0iMTIiLz4KICAgIDxwYXRoIGQ9Ik0yNTYgNjAgQzM0MCA2MCwgNDAwIDkwLCA0MDAgMTgwIEM0MDAgMzAwLCAzMTAgMzkwLCAyNTYgNDQwIEMyMDIgMzkwLCAxMTIgMzAwLCAxMTIgMTgwIEMxMTIgOTAsIDE3MiA2MCwgMjU2IDYwIFoiIGZpbGw9IiMyYjMwMjYiIHN0cm9rZT0iIzVjNjY1MiIgc3Ryb2tlLXdpZHRoPSIxNiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogICAgPHBhdGggZD0iTTI3MCAxMTAgTDE2MCAyNjAgTDI0MCAyNjAgTDIyMCAzOTAgTDM0MCAyMjAgTDI2MCAyMjAgWiIgZmlsbD0iI2ZmMmEyYSIgZmlsdGVyPSJkcm9wLXNoYWRvdygwcHggNHB4IDhweCByZ2JhKDI1NSw0Miw0MiwwLjQpKSIvPgogICAgPGNpcmNsZSBjeD0iMTYwIiBjeT0iMTMwIiByPSIxMiIgZmlsbD0iI2ZmMTc0NCIvPgogICAgPGNpcmNsZSBjeD0iMzUyIiBjeT0iMTMwIiByPSIxMiIgZmlsbD0iIzAwYjBmZiIvPgo8L3N2Zz4=">
     <style>
@@ -54,9 +54,7 @@
             color: #a0aab2;
             font-size: 13px;
             margin-top: 4px;
-            /* text-transform: capitalize eliminado para mostrar "de julio" correctamente */
         }
-        /* Temporizador de cuenta regresiva */
         .countdown-banner {
             background-color: #2b3026;
             border: 1px solid #ff3d00;
@@ -94,7 +92,6 @@
             border-bottom: 1px solid #384231;
             padding-bottom: 5px;
         }
-        /* Checklist ANTES de los contadores */
         .checklist-container {
             margin-bottom: 15px;
             padding-bottom: 12px;
@@ -132,7 +129,6 @@
             color: #717c68;
             text-decoration: line-through;
         }
-        /* Contadores con límite */
         .task-row {
             display: flex;
             justify-content: space-between;
@@ -202,7 +198,6 @@
             width: 0%;
             transition: width 0.3s ease;
         }
-        /* Registro diario total e Historial */
         .history-container {
             background-color: #2b3026;
             border-radius: 12px;
@@ -261,8 +256,6 @@
         .btn-reset:hover {
             background-color: #ff6e40;
         }
-        
-        /* Colores Temáticos: Todo lo que era verde ahora es rojo */
         .color-alg { color: #ff1744; }
         .bg-alg { background-color: #ff1744; }
         .color-fis { color: #00b0ff; }
@@ -288,7 +281,6 @@
     <div class="subject-container" style="border-left-color: #ff1744;">
         <div class="subject-title color-alg">Álgebra</div>
         
-        <!-- PROTOCOLO DIARIO ANTES -->
         <div class="checklist-container">
             <div class="checklist-title color-alg">Protocolo Prerrequisito</div>
             <div class="check-item">
@@ -301,7 +293,6 @@
             </div>
         </div>
 
-        <!-- CONTADORES CON LÍMITE -->
         <div class="task-row">
             <div class="task-info">
                 <div class="task-name">Práctica Auditada</div>
@@ -333,7 +324,6 @@
     <div class="subject-container" style="border-left-color: #00b0ff;">
         <div class="subject-title color-fis">Física</div>
         
-        <!-- PROTOCOLO DIARIO ANTES -->
         <div class="checklist-container">
             <div class="checklist-title color-fis">Protocolo Prerrequisito</div>
             <div class="check-item">
@@ -350,7 +340,6 @@
             </div>
         </div>
 
-        <!-- CONTADORES CON LÍMITE -->
         <div class="task-row">
             <div class="task-info">
                 <div class="task-name">Práctica Auditada</div>
@@ -439,7 +428,8 @@
         fis_teo: parseInt(localStorage.getItem('fis_teo')) || 0
     };
 
-    let history = JSON.parse(localStorage.getItem('study_history_v3')) || [];
+    // EL BUG ESTABA AQUÍ: Se usaba "history" que choca con "window.history"
+    let studyHistory = JSON.parse(localStorage.getItem('study_history_v3')) || [];
 
     function saveCheckbox(id) {
         localStorage.setItem(id, document.getElementById(id).checked);
@@ -455,16 +445,13 @@
 
     function updateUI() {
         for (let key in data) {
-            // Render de contadores
             document.getElementById('count-' + key.replace('_', '-')).innerText = data[key];
-            
-            // Render de barra de progreso
             let percent = (data[key] / GOALS[key]) * 100;
             document.getElementById('prog-' + key.replace('_', '-')).style.width = percent + '%';
         }
     }
 
-    // Actualizar conteo con LÍMITE estricto (no pasa la meta, no baja de 0)
+    // Actualizar conteo con LÍMITE estricto
     function updateCount(task, change) {
         let newValue = data[task] + change;
         if (newValue >= 0 && newValue <= GOALS[task]) {
@@ -476,12 +463,12 @@
 
     function renderHistory() {
         const container = document.getElementById('history-log');
-        if (history.length === 0) {
+        if (studyHistory.length === 0) {
             container.innerHTML = '<div style="font-size:11px; color:#5c6652; text-align:center; padding:10px;">Sin registros guardados todavía.</div>';
             return;
         }
         
-        container.innerHTML = history.slice().reverse().map(item => `
+        container.innerHTML = studyHistory.slice().reverse().map(item => `
             <div class="history-item ${item.success ? 'hist-success' : 'hist-fail'}">
                 <strong>${item.date}</strong>
                 <span>${item.summary}</span>
@@ -490,14 +477,13 @@
         `).join('');
 
         // Calcular eficiencia total
-        const successCount = history.filter(h => h.success).length;
-        const efficiency = ((successCount / history.length) * 100).toFixed(0);
+        const successCount = studyHistory.filter(h => h.success).length;
+        const efficiency = ((successCount / studyHistory.length) * 100).toFixed(0);
         document.getElementById('history-efficiency').innerText = `${efficiency}% OK`;
     }
 
     function resetDaily() {
         if(confirm('¿Querés cerrar el día de estudio? Se archivará tu progreso en el Registro Diario y se reiniciarán los contadores.')) {
-            // Evaluar si se alcanzó el objetivo total
             const success = data.alg_prac === GOALS.alg_prac && 
                             data.alg_teo === GOALS.alg_teo && 
                             data.fis_prac === GOALS.fis_prac && 
@@ -506,21 +492,18 @@
             const dateStr = new Date().toLocaleDateString('es-AR', { day: 'numeric', month: 'short' });
             const summaryStr = `Álg: ${data.alg_prac}P/${data.alg_teo}T | Fís: ${data.fis_prac}P/${data.fis_teo}T`;
             
-            // Añadir al registro
-            history.push({
+            studyHistory.push({
                 date: dateStr,
                 success: success,
                 summary: summaryStr
             });
-            localStorage.setItem('study_history_v3', JSON.stringify(history));
+            localStorage.setItem('study_history_v3', JSON.stringify(studyHistory));
             
-            // Reiniciar contadores locales
             for (let key in data) {
                 data[key] = 0;
                 localStorage.setItem(key, 0);
             }
             
-            // Reiniciar checkboxes
             CHECKBOXES.forEach(id => {
                 document.getElementById(id).checked = false;
                 localStorage.setItem(id, false);
